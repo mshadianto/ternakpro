@@ -1,6 +1,6 @@
 import React from "react";
 import ReactDOM from "react-dom/client";
-import PoultryFarmApp from "../peternakan-ayam.jsx";
+import PoultryFarmApp from "../App.jsx";
 
 // Polyfill window.storage for browser localStorage
 if (!window.storage) {
